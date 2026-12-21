@@ -16,25 +16,26 @@
         <img src="Assets/Tree.png" alt="tree image" id="treeImage">
     </div>
 
-    <button id="hang-button">Leave me a message!</button>
-    <button id="cancel-button" hidden>cancel</button>
+    <button id="hangButton">Leave me a message!</button>
+    <button id="cancelButton" hidden>cancel</button>
     <p id="hint" hidden>Click on the tree to send a message!</p>
+
     <dialog id="writeBox">
         <form action="" id="form">
             <h2>Send a message!</h2>
 
             <p>Pick a gift</p>
             <div id="picker">
-                <label for=""><input type="radio" name="gift" value="Gift red.png" checked><img src="Assets/Gift red.png" alt="red gift box"></label>
-                <label for=""><input type="radio" name="gift" value="Gift green.png"><img src="Assets/Gift green.png" alt="green gift box"></label>
-                <label for=""><input type="radio" name="gift" value="Gift blue.png"><img src="Assets/Gift blue.png" alt="blue gift box"></label>
+                <label for=""><input type="radio" name="gift" value="gift1.png" checked><img src="Assets/gift1.png" alt="red gift box"></label>
+                <label for=""><input type="radio" name="gift" value="gift2.png"><img src="Assets/gift2.png" alt="green gift box"></label>
+                <label for=""><input type="radio" name="gift" value="gift3.png"><img src="Assets/gift3.png" alt="blue gift box"></label>
             </div>
             <label for="nameInput">Your name:</label>
             <input id="nameInput" type="text" maxlength="30" required />
-
+            <br>
             <label for="messageInput">Your message:</label>
             <textarea type="text" id="messageInput" maxlength="200" rows="4" required></textarea>
-
+            <br>
             <p class="note">Anyone who visits this page can see this message ¯\_(ツ)_/¯</p>
             <button type="submit">Hang gift on the tree :D</button>
             <button id="formCancel" class="outline">cancel</button>
