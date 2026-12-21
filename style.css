@@ -18,8 +18,11 @@ body{
     font-style: normal;
     font-variation-settings:
     "wdth" 100;
-    background-color: var(--background-color);
+    background-image: url("Assets/bg.png");
+    background-position: center;
+    background-size: cover;
     text-align: center;
+    background-repeat: no-repeat;
 }
 
 button{
@@ -82,10 +85,10 @@ button{
     background: #e5f3e9;
 }
 
-/* #picker input{
+#picker input{
     position: absolute;
     opacity: 0;
-} */
+}
 
 form{
     display: flex;
